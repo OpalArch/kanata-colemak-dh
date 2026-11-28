@@ -4,7 +4,7 @@ set -eu
 # ------------------------------------------------------------------------------
 # Configuration variables
 # ------------------------------------------------------------------------------
-REPO_RAW_BASE="https://raw.githubusercontent.com/OpaliteArchitect/kanata-colemak-dh/main"
+REPO_RAW_BASE="https://raw.githubusercontent.com/OpalArch/kanata-colemak-dh/main"
 KANATA_RELEASE_ZIP="https://github.com/jtroo/kanata/releases/latest/download/linux-binaries-x64.zip"
 
 CONFIG_DIR="$HOME/.config/kanata"
