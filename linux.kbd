@@ -39,7 +39,7 @@
 ;; Extend layer
 ;; Inspired by DreymaR's BigBag Extend layer
 (deflayer extend
-  caps    pp   prev next _     mute vold volu media homepage _  _      _                   ;; 13
+  caps    _    sleep _   mute  vold volu _    brdn  brup prev   pp     next                ;; 13
   _       f1   f2   f3   f4    f5   f6   f7   f8    f9   f10    f11    f12   pause         ;; 14
   lrld    esc  @mwu @bk  @fw   @cup pgup home up    end  del    @rdo   ins   homepage      ;; 14
   _       lalt @mwd lsft lctl  @cdn pgdn lft  down  rght bspc   menu   prtsc               ;; 13
