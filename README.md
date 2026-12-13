@@ -6,20 +6,22 @@ Based directly on the [Colemak Mod-DH Kanata template](https://github.com/Colema
 
 ## Linux
 
-_Tested on Fedora Linux 45 (KDE Plasma Desktop Edition)._
+_Tested on Fedora Linux 45 (KDE Plasma Desktop Edition) and Arch Linux._
 
-Run the setup script to download the latest Kanata binary and `linux.kbd` and enable instantly and on every login:
+Run `setup-linux.sh` to download the latest Kanata binary and `linux.kbd` and enable instantly and on every login:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/OpalArch/kanata-colemak-dh/main/setup-linux.sh | sh
 ```
 
-_(Note: You will be need to provide your password for sudo: for configuring groups and modules.)_
+You need to enter your password for sudo for configuring groups and modules.
+
+_(Note: I had to reboot on Arch for group membership changes to apply. Fedora was able to hot-reload.)_
 
 ## Windows
 
-1. Download the latest Windows release (`windows-binaries-x64.zip` or `windows-binaries-arm64.zip`) from [Kanata Releases](https://github.com/jtroo/kanata/releases/latest) and extract it to a folder.
-2. Download [`windows.kbd`](https://github.com/OpalArch/kanata-colemak-dh/blob/main/windows.kbd) from this repository, rename it to `kanata.kbd`, and place it in the same folder as the Kanata executable.
+1. Download Kanata for Windows (`windows-binaries-x64.zip` or `windows-binaries-arm64.zip`) from [Kanata Releases](https://github.com/jtroo/kanata/releases/latest) and extract.
+2. Download [`windows.kbd`](https://github.com/OpalArch/kanata-colemak-dh/blob/main/windows.kbd) from this repository, rename it to `kanata.kbd`, and place it inside the extracted zip folder.
 3. Run `kanata_windows_gui_winIOv2_x64.exe`.
 
 _Feel free to use, modify, distribute, or incorporate these files with no restrictions._
