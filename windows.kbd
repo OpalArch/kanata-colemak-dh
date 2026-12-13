@@ -29,11 +29,11 @@
 ;; Colemak Mod-DH main layer
 (deflayer colemak-dh
   esc     f1   f2   f3   f4   f5   f6   f7   f8   f9   f10  f11  f12
-  grv      1    2    3    4    5    6    7    8    9    0    -    =    bspc
-  tab      q    w    f    p    b    j    l    u    y    ;    [    ]    \
-  @ext-tog a    r    s    t    g    m    n    e    i    o    '    ret
-  lsft        x    c    d    v    z    k    h    ,    .    /    rsft
-  lctl     lalt lmet           spc            @sym rmet _    _
+  grv     1    2    3    4    5    6    7    8    9    0    -    =    bspc
+  tab     q    w    f    p    b    j    l    u    y    ;    [    ]    \
+  @ext    a    r    s    t    g    m    n    e    i    o    '    ret
+  lsft       x    c    d    v    z    k    h    ,    .    /    rsft
+  lctl    lalt lmet           spc            @sym _    _    _
 )
 
 ;; Extend layer
@@ -60,10 +60,10 @@
 ;; Aliases for cleaner layer definitions
 (defalias
   ;; Extend layer toggle on Caps Lock
-  ext       (tap-dance 200 ($ext-tog (multi $ext-sw slck)))
-  clmk      (tap-dance 200 (XX (multi $clmk-sw slck)))
-  sym       $sym-tog
-  ext-tog   $ext-tog
+  ;; ext       (tap-dance 200 ($ext-tog (multi $ext-sw slck)))
+  ;; clmk      (tap-dance 200 (XX (multi $clmk-sw slck)))
+  sym          (layer-toggle symbols)
+  ext          (layer-toggle extend)
 
   ;; Common shortcuts for Extend layer
   cpy  C-c   ;; Copy
@@ -73,7 +73,7 @@
   all  C-a   ;; Select All
   bk   A-lft ;; Browser back
   fw   A-rght ;; Browser forward
-  rdo  C-y
+  rdo  C-S-z
 
   mwu (mwheel-accel-up      $initial-velocity $maximum-velocity $acceleration-multiplier $deceleration-multiplier)
   mwd (mwheel-accel-down    $initial-velocity $maximum-velocity $acceleration-multiplier $deceleration-multiplier)
@@ -91,9 +91,7 @@
 
 (defvar
   ext-sw    (layer-switch extend)
-  ext-tog   (layer-toggle extend)
   clmk-sw   (layer-switch colemak-dh)
-  sym-tog   (layer-toggle symbols)
 
   m-interval 15
   m-accel 1000
