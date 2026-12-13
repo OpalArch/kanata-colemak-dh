@@ -2,6 +2,8 @@
 
 [Colemak-DH](https://colemakmods.github.io/mod-dh/) ANSI layout with [Extend](https://dreymar.colemak.org/layers-extend.html) and [Symbols layer](https://colemakmods.github.io/ergonomic-mods/symbols.html) `.kbd` configuration files for [Kanata](https://github.com/jtroo/kanata).
 
+Aka `mod-dh-ansi-us`.
+
 Based directly on the [Colemak Mod-DH Kanata template](https://github.com/ColemakMods/mod-dh/blob/master/kanata/colemak-dh-ansi.kbd). Inspired by [DreymaR's EPKL](https://github.com/DreymaR/BigBagKbdTrixPKL).
 
 ## Linux
