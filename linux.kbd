@@ -44,7 +44,17 @@
   lrld    esc  @mwu @bk  @fw   @cup pgup home up    end  del    @rdo   ins   homepage      ;; 14
   _       lalt @mwd lsft lctl  @cdn pgdn lft  down  rght bspc   menu   prtsc               ;; 13
   @ac        C-x  C-c  mlft  C-v  C-z  mmid mrgt @clf  @crg   _      _                     ;; 12
-  _       _    _                ret               _    _    _      _                       ;; 8
+  _       _    _                ret          @ex2 _    _    _                              ;; 8
+)
+
+;; Home row mods layer for the right hand
+(deflayer extend-2
+  XX      XX   XX   XX   XX   XX   XX   XX   XX   XX   XX   XX   XX
+  XX      XX   XX   XX   XX   XX   XX   XX   XX   XX   XX   XX   XX   XX
+  XX      XX   XX   XX   XX   XX   XX   XX   XX   XX   XX   XX   XX   XX
+  @ext    XX   XX   XX   XX   XX   XX   lctl lsft XX   lalt XX   XX
+  XX         XX   XX   XX   XX   XX   XX   XX   XX   XX   XX   XX
+  XX      XX   XX             XX             @sym XX   XX   XX
 )
 
 ;; Symbols layer for programming
@@ -52,7 +62,7 @@
   _       _    _    _    _    _    _    _    _    _    _    _    _
   _       _    _    _    _    _    _    _    _    _    _    _    _    bspc
   _       S-1  S-2  S-3  S-4  S-5  =    7    8    9    +    _    _    _
-  _       \    S-\  S-[  S-9  [    S-8  4    5    6    -    S--  _
+  @ex2    \    S-\  S-[  S-9  [    S-8  4    5    6    -    S--  _
   _          S-7  S-]  S-0  ]    S-6  0    1    2    3    `    _
   _       _    _              _              _    _    _    _
 )
@@ -60,10 +70,11 @@
 ;; Aliases for cleaner layer definitions
 (defalias
   ;; Extend layer toggle on Caps Lock
-  ;; ext       (tap-dance 200 ($ext-tog (multi $ext-sw slck)))
-  ;; clmk      (tap-dance 200 (XX (multi $clmk-sw slck)))
-  sym          (layer-while-held symbols)
-  ext          (layer-while-held extend)
+  ;; ext        (tap-dance 200 ($ext-tog (multi $ext-sw slck)))
+  ;; clmk       (tap-dance 200 (XX (multi $clmk-sw slck)))
+  sym           (layer-while-held symbols)
+  ext           (layer-while-held extend)
+  ex2           (layer-while-held extend-2)
 
   ;; Common shortcuts for Extend layer
   cpy  C-c   ;; Copy
