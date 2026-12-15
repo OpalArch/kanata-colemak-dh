@@ -62,8 +62,8 @@
   ;; Extend layer toggle on Caps Lock
   ;; ext       (tap-dance 200 ($ext-tog (multi $ext-sw slck)))
   ;; clmk      (tap-dance 200 (XX (multi $clmk-sw slck)))
-  sym          (layer-toggle symbols)
-  ext          (layer-toggle extend)
+  sym          (layer-while-held symbols)
+  ext          (layer-while-held extend)
 
   ;; Common shortcuts for Extend layer
   cpy  C-c   ;; Copy
