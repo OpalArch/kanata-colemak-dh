@@ -85,7 +85,7 @@
   all  C-a   ;; Select All
   bk   A-lft ;; Browser back
   fw   A-rght ;; Browser forward
-  rdo  C-S-z
+  rdo  C-y
 
   mwu (mwheel-accel-up      $initial-velocity $maximum-velocity $acceleration-multiplier $deceleration-multiplier)
   mwd (mwheel-accel-down    $initial-velocity $maximum-velocity $acceleration-multiplier $deceleration-multiplier)
